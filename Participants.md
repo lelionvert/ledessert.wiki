@@ -1,38 +1,33 @@
-
-
 # Facilitateur
-
 * Arnaud LeMaire
 
 # Participants
-* LEMAIRE Arnaud
-* Fakih	Houssam
-* Sacko	Dipa
-* Novembre Manuel
-* Nantchouang Cyrille
-* Ebstein Bruno
-* Turmo	Adrien
-* Nieto	Thomas
-* Vo Jean-François
-* de Bellabre Ubald
-* Nguyen Ismaïl
-* Xu Wallon
-* Inaflas Thami
-* Ouhrochan Zakaria
-* Guijjane Zouhair
-* Delarochette Gabriel
-* Lamerand Yohan
-* Nizan Anthony
-* Grine	Alice
-* Labrousse Fabien
-* Raguin Jacques
-* Reinier Maxime
-* Noel Loic
-* Boehm Jérémy
-* Boisnard Mathieu
-* Fries Valentin
-* Bacha Yohann
-* Ferreira Sabine
-* Kodjo	Kevin
-
-
+*	Yohann	BACHA
+*	Mathieu	BOISNARD
+*	Ubald	de Bellabre
+*	Gabriel	DELAROCHETTE
+*	bruno	ebstein
+*	Houssam	FAKIH
+*	Sabine	FERREIRA
+*	Valentin	FRIES
+*	Alice	GRINE
+*	Zouhair	Guijjane
+*	Thami	INAFLAS
+*	Kevin	KODJO
+*	Fabien	LABROUSSE
+*	Yohan	LAMERAND
+*	Jean-Sébastien	LEFRANC
+*	Cyrille	NANTCHOUANG
+*	Ismaïl	NGUYEN
+*	Thomas	Nieto
+*	Anthony	NIZAN
+*	Loic	NOEL
+*	Manuel	novembre
+*	Zakaria	Ouhrochan
+*	Jacques	RAGUIN
+*	Maxime	REINIER
+*	Dipa	Sacko
+*	Adrien	Turmo
+*	Jean-Luc	UCH
+*	Jean-François	Vo
+*	Wallon	Xu
