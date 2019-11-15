@@ -1,5 +1,5 @@
 Points positifs
-* Loi des deux pieds
+* exemple: Loi des deux pieds
 
 Axes d'améliorations
 * problème d'accès wifi ?
