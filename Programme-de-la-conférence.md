@@ -2,9 +2,10 @@
 
 | Heure | Activités                      
 |-------|-------------------------------|
-| 19:15 | Arrivée des participants      |
-| 19:30 | Apéritif    |
-| 21:00 | Dîner                         |
+| 19:15 | RDV à la gare Saint Rémy LES CHEVREUSES |
+| 19:30 | Départ Navette    |
+| 20:00 | Apéritif   |
+| 21:00 | Dîner Buffet  |
 
 ## Vendredi 22 Novembre 
 
@@ -12,7 +13,7 @@
 |-------|-----------------------|
 | 07:30 | Petit déjeuner        |
 | 09:00 | Ateliers de travail    |
-| 12:00 | Déjeuner Buffet    |
+| 12:30 | Déjeuner Buffet    |
 | 19:00 | Apéritif      |
 | 20:30 | Dîner      |
 
@@ -22,5 +23,5 @@
 |-------|-----------------------|
 | 07:30 | Petit déjeuner        |
 | 09:00 | Ateliers de travail    |
-| 12:00 | Déjeuner Buffet    |
+| 12:30 | Déjeuner Buffet    |
 | 18:30 | Fin de la conférence  |
