@@ -1,5 +1,5 @@
 Le rendez-vous est fixé jeudi 21 novembre à 19h15 à la sortie du RER B SAINT REMY LES CHEVREUSES
-Un bus nous attend ensuite au château situé à 3 km.
+Une navette nous attend ensuite au château situé à 3 km.
 Attention, soyez à l'heure, le bus ne fera qu'un seul trajet. 
 
 ```
@@ -9,4 +9,3 @@ Chemin du Mail (ou Chemin de Bonnelles, selon les GPS)
 Tel : +33 (0)6 58 86 42 79
 ```
 
-Navette à disposition à la gare
