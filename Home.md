@@ -7,4 +7,4 @@
 
 
 ## Programme
-* [[Programme de la conférence: Times and Dates]]
+* [[Programme de la conférence]]
