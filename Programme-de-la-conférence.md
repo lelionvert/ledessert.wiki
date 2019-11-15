@@ -10,7 +10,7 @@
 | Heure | Activités             |
 |-------|-----------------------|
 | 07:00 | Petit déjeuner        |
-| 09:00 | Atelier de travail    |
+| 09:00 | Ateliers de travail    |
 | 19:00 | Dîner                 |
 
 ## Samedi 23 Novembre 
@@ -18,6 +18,6 @@
 | Heure | Activités             |
 |-------|-----------------------|
 | 07:00 | Petit déjeuner        |
-| 09:00 | Atelier de travail    |
+| 09:00 | Ateliers de travail    |
 | 18:00 | Fin de la conférence  |
 
