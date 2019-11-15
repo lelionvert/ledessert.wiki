@@ -6,7 +6,7 @@
 *	Mathieu	BOISNARD
 *	Ubald	de Bellabre
 *	Gabriel	DELAROCHETTE
-*	bruno	ebstein
+*	Bruno	Ebstein
 *	Houssam	FAKIH
 *	Sabine	FERREIRA
 *	Valentin	FRIES
