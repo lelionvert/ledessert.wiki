@@ -1,6 +1,6 @@
-= Points positifs =
+Points positifs
 * Loi des deux pieds
 
-= Axes d'améliorations=
+Axes d'améliorations
 Faites part de vos avis:
-* problème d'accès wifi 
+* problème d'accès wifi ?
