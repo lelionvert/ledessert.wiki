@@ -2,7 +2,7 @@
 
 | Heure | Activités                      
 |-------|-------------------------------|
-| 19:00 | arrivée                       |
+| 19:00 | Arrivée des participants      |
 | 20:00 | Dîner                         |
 
 ## Vendredi 22 Novembre 
