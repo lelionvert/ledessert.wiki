@@ -7,5 +7,9 @@
 
 
 ## Programme
-* [[Programme de la conférence]]
 * [[Arrivée]]
+* [[Programme de la conférence]]
+
+
+## Activités
+* [[Activités annexes]]
