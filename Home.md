@@ -12,4 +12,4 @@ Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 
 
 ## Activités
-* [[Activités annexes]] : Proposez des activités annexes pour le matin ou le soir
+* [[Activités annexes]] : Proposez des activités annexes pour le soir
