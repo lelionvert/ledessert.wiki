@@ -9,7 +9,7 @@ Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Programme
 * [[Arrivée au château]]
 * [[Programme de la conférence]]
-
+* Lightning talks: présentation bref  d'un sujet pour démarrer une discussion 
 
 ## Activités
 * [[Activités annexes]] : Proposez des activités annexes pour le soir
