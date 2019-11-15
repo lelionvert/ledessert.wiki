@@ -2,7 +2,7 @@
 ## Contacts
 
 * [[Contacts]]: Pour tout problème rencontré pendant votre séjour ou si vous avez besoin d'aide
-* [[Participants]]:  Participants de la
+* [[Participants]]:  Listes des participants
 * [[Avis]]: Faites part de votre retour d'expérience sur la 1er édition du DESSERT
 
 
@@ -12,4 +12,4 @@
 
 
 ## Activités
-* [[Activités annexes]]
+* [[Activités annexes]] : Proposez des activités annexes pour le matin ou le soir
