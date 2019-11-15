@@ -9,6 +9,7 @@ Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Programme
 * [[Arrivée au château]]
 * [[Programme de la conférence]]
+* [[Incubation de sessions]] : proposez vos idées de sessions!
 
 
 ## Activités
