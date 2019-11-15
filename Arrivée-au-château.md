@@ -1,3 +1,7 @@
+Le rendez-vous est fixé jeudi 21 novembre à 19h15 à la sortie du RER B SAINT REMY LES CHEVREUSES
+Un bus nous attend ensuite au château situé à 3 km.
+Attention, soyez à l'heure, le bus ne fera qu'un seul trajet. 
+
 ```
 Château de Meridon
 Chemin du Mail (ou Chemin de Bonnelles, selon les GPS)
