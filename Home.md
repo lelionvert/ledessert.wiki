@@ -1,4 +1,4 @@
-![Logo Ledessert](https://github.com/lelionvert/ledessert/tree/master/images/logo_leddesert.jpg| width=100)
+![Logo Ledessert](https://github.com/lelionvert/ledessert/tree/master/images/logo_ledesert.jpg| width=100)
 
 ***
 
