@@ -2,7 +2,7 @@ Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Contacts
 
 * [[Contacts]]: Pour tout problème rencontré pendant votre séjour ou si vous avez besoin d'aide
-* [[Participants]]:  Listes des participants
+* [[Participants]]:  Liste des participants
 * [[Avis]]: Faites part de votre retour d'expérience sur la 1er édition du DESSERT
 
 
