@@ -1,6 +1,3 @@
-![Logo Ledessert](https://github.com/lelionvert/ledessert/blob/master/images/logo_ledessert.jpg)
-
-***
 
 Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Contacts
@@ -19,3 +16,6 @@ Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Activités
 * [[Lightning talks]] présentation bref  d'un sujet pour démarrer une discussion 
 * [[Activités annexes]] : Proposez des activités annexes pour le soir
+
+***
+![Logo Ledessert](https://github.com/lelionvert/ledessert/blob/master/images/logo_ledessert.jpg)
