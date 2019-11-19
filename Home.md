@@ -1,7 +1,7 @@
-![Logo Ledessert](images/logo_ledessert.jpg)
+![Logo Ledessert](images/logo_ledessert.jpg| width=100)
 ***
 
-Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV | width=100))
+Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
 ## Contacts
 
 * [[Contacts]]: Pour tout problème rencontré pendant votre séjour ou si vous avez besoin d'aide
