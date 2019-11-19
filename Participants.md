@@ -1,5 +1,5 @@
 # Facilitateur
-* Arnaud LeMaire
+* Arnaud Lemaire
 
 # Participants
 *	Yohann	Bacha
