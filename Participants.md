@@ -2,32 +2,33 @@
 * Arnaud LeMaire
 
 # Participants
-*	Yohann	BACHA
-*	Mathieu	BOISNARD
-*	Ubald	de Bellabre
-*	Gabriel	DELAROCHETTE
+*	Yohann	Bacha
+*	Mathieu	Boisnard
+*	Ubald	De Bellabre
+*	Gabriel	Delarochette
 *	Bruno	Ebstein
-*	Houssam	FAKIH
-*	Sabine	FERREIRA
-*	Valentin	FRIES
-*	Alice	GRINE
+*	Houssam	Fakih
+*	Sabine	Ferreira
+*	Alice	Grine
 *	Zouhair	Guijjane
-*	Thami	INAFLAS
-*	Kevin	KODJO
-*	Fabien	LABROUSSE
-*	Yohan	LAMERAND
-*	Jean-Sébastien	LEFRANC
-*	Cyrille	NANTCHOUANG
-*	Ismaïl	NGUYEN
+*	Thami	Inaflas
+*	Kevin	Kodjo
+*	Fabien	Labrousse
+*	Yohan	Lamerand
+*	Jean-Sébastien	Lefranc
+*	Arnaud	Lemaire
+*	Cyrille	Nantchouang
+*	Ismaïl	Nguyen
 *	Thomas	Nieto
-*	Anthony	NIZAN
-*	Loic	NOEL
-*	Manuel	novembre
+*	Anthony	Nizan
+*	Loic	Noël
+*	Manuel	Novembre
 *	Zakaria	Ouhrochan
-*	Jacques	RAGUIN
-*	Maxime	REINIER
+*	Eva	Pépiot Nguyen
+*	Jacques	Raguin
+*	Maxime	Reinier
 *	Dipa	Sacko
 *	Adrien	Turmo
-*	Jean-Luc	UCH
+*	Jean-LUC	UCH
 *	Jean-François	Vo
 *	Wallon	Xu
