@@ -1,4 +1,5 @@
-![Logo Ledessert](https://github.com/lelionvert/ledessert/tree/master/images| width=100)
+![Logo Ledessert](https://github.com/lelionvert/ledessert/tree/master/images/logo_leddesert.jpg| width=100)
+
 ***
 
 Slack :[#Dessert2019](https://app.slack.com/client/T3DKSKPTK/CQ8N8KUKV)
